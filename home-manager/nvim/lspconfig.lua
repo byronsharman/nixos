@@ -3,6 +3,7 @@ lsp_opts = {
     cmd = {"npx", "biome", "lsp-proxy"},
   },
   clangd = {},
+  csharp_ls = {},
   gleam = {},
   gopls = {},
   ocamllsp = {},
