@@ -181,6 +181,12 @@
     desktopManager.gnome.enable = true;
     displayManager.gdm.enable = true;
 
+    avahi = {
+      enable = true;
+      nssmdns4 = true;
+      openFirewall = true;   # opens UDP 5353
+    };
+
     mullvad-vpn = {
       enable = true;
       gui.enable = true;
@@ -194,11 +200,21 @@
       jack.enable = true;
       pulse.enable = true;
       wireplumber.enable = true;
+      extraConfig.pipewire."50-raop-discover" = {
+        "context.modules" = [
+          { name = "libpipewire-module-raop-discover"; }
+        ];
+      };
     };
 
     power-profiles-daemon.enable = true;
+
+    resolved = {
+      enable = true;
+      settings.Resolve.MulticastDNS = "no";
+    };
+
     upower.enable = true;
-    resolved.enable = true;
   };
 
   # Open ports in the firewall.
