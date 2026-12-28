@@ -24,27 +24,7 @@
         plugin = nvim-lspconfig;
         config = builtins.readFile ./lspconfig.lua;
       }
-      {
-        plugin = nvim-treesitter-legacy.withAllGrammars;
-        config = ''
-          require('nvim-treesitter.configs').setup({
-            highlight = {
-              enable = true,
-              additional_vim_regex_highlighting = false,
-             },
-             incremental_selection = {
-               enable = true,
-               keymaps = {
-                 init_selection = '<CR>',
-                 scope_incremental = '<CR>',
-                 node_incremental = '<TAB>',
-                 node_decremental = '<S-TAB>',
-               },
-             },
-            indent = { enable = true },
-          })
-        '';
-      }
+      { plugin = nvim-treesitter.withAllGrammars; }
       {
         plugin = guess-indent-nvim;
         config = "require('guess-indent').setup{}";
