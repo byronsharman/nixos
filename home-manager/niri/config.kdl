@@ -469,6 +469,11 @@ binds {
     Mod+Shift+I         { move-workspace-down; }
     Mod+Shift+U         { move-workspace-up; }
 
+    Mod+Shift+Ctrl+Page_Down { move-column-to-new-workspace-below; }
+    Mod+Shift+Ctrl+Page_Up   { move-column-to-new-workspace-above; }
+    Mod+Shift+Ctrl+I         { move-column-to-new-workspace-below; }
+    Mod+Shift+Ctrl+U         { move-column-to-new-workspace-above; }
+
     // You can bind mouse wheel scroll ticks using the following syntax.
     // These binds will change direction based on the natural-scroll setting.
     //
